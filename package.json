@@ -55,7 +55,7 @@
 	],
 	"devDependencies": {
 		"docsify-cli": "^4.4.4",
-		"pre-commit": "^1.2.2"
+		"pre-commit": "^2.0.0"
 	},
 	"galleryBanner": {
 		"color": "#2d323b",
